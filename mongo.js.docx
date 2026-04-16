@@ -1,0 +1,18 @@
+use EBAC
+
+db.alunos.insertMany([
+    { "nome": "Fabio", "nota": 7, "curso": "QA" },
+    { "nome": "Alice", "nota": 9, "curso": "SQL" },
+    { "nome": "Mariana", "cargo": "Professora", "curso": ["QA", "FrontEnd", "MongoDB"] },
+    { "nome": "Joao", "nota": 7, "curso": "QA" },
+    { "nome": "Paulo", "nota": 5, "curso": "Dev" },
+    { "nome": "Maria", "nota": 8, "curso": "QA" },
+    { "nome": "Jose", "nota": 4, "curso": "SQL" },
+    { "nome": "Ana", "nota": 9, "curso": "QA" },
+    { "nome": "Jose Pedro", "nota": 7, "curso": "UX" }
+])
+
+db.alunos.find().sort({ nome: 1 })
+db.alunos.find({ curso: "SQL" })
+db.alunos.find({ nota: { $gte: 6 }, curso: "QA" })
+db.alunos.find({ nome: { $regex: "Pedro" } })

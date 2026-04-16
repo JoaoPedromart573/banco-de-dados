@@ -1,0 +1,37 @@
+CREATE TABLE EBAC(
+    AlunoId INTEGER PRIMARY KEY AUTOINCREMENT,
+    Nome VARCHAR(30),
+    Curso VARCHAR(20),
+    Nota INTEGER
+);
+
+INSERT INTO EBAC (Nome, Curso, Nota)
+VALUES
+    ('Fabio', 'QA', 5),
+    ('Jose Pedro', 'Dev', 8),
+    ('Mariana', 'QA', 9),
+    ('Aline', 'QA', 6),
+    ('Alice', 'SQL', 7),
+    ('Joao', 'Dev', 5),
+    ('Alan', 'QA', 8),
+    ('Wesley', 'SQL', 4),
+    ('Pedro', 'UX', 3);
+
+SELECT * 
+FROM EBAC 
+ORDER BY Nome ASC;
+
+
+SELECT * 
+FROM EBAC 
+WHERE Curso = 'QA';
+
+
+SELECT * 
+FROM EBAC 
+WHERE Nota >= 6;
+
+
+SELECT * 
+FROM EBAC 
+WHERE Nome LIKE '%Pedro%';
